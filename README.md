@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🏥 Arogya-Sahaya-Local
 
-# Run and deploy your AI Studio app
+An AI-powered local healthcare assistance application built with TypeScript and Vite, leveraging the Gemini API to provide intelligent health insights and assistance.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/1dc01c8f-80e4-4db9-a041-791668e3e297
+## 🚀 Features
 
-## Run Locally
+* 🤖 **AI-Powered Assistance:** Smart healthcare guidance driven by the Gemini API.
+* ⚡ **Lightning Fast:** Built on top of **Vite** and **TypeScript** for an optimized developer experience and performance.
+* 🔒 **Local-First:** Designed to run locally with seamless environment configuration.
 
-**Prerequisites:**  Node.js
+---
 
+## 🛠️ Prerequisites
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Before getting started, ensure you have the following installed on your machine:
+* [Node.js](https://nodejs.org/) (Latest LTS version recommended)
+* A Gemini API Key
+
+---
+
+## 💻 Getting Started
+
+Follow these simple steps to set up and run the project locally on your machine:
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/ananya-v-664/Arogya-Sahaya-Local.git](https://github.com/ananya-v-664/Arogya-Sahaya-Local.git)
+cd Arogya-Sahaya-Local
